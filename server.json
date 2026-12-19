@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bzzsim/esim",
+  "title": "Bzzsim travel eSIMs",
+  "description": "Search and buy travel data eSIMs for 190+ countries. User pays via link; QR/LPA returned.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bzzsim.com/en/resellers",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://bzzsim.com/mcp" }
+  ]
+}
